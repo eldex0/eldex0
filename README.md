@@ -51,7 +51,7 @@ the project is still being worked on locally. the previous Windows build passed 
 
 *building things because it's fun. coding is magic, apparently.*
 
-[my website](https://kittencode.net/) · [my repositories](https://github.com/eldex0?tab=repositories)
+[my website](https://kittencode.net/) · [guns.lol](https://guns.lol/eldex) · [my repositories](https://github.com/eldex0?tab=repositories)
 
 <sub>My Little Pony G4 fan art, made for this profile. Not affiliated with Hasbro.</sub>
 
