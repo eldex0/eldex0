@@ -25,12 +25,25 @@ i like experimenting with desktop apps, privacy, security tools and games. most 
 
 a rust CLI + interactive terminal toolkit for authorized security checks, personal exposure audits and everyday local utilities. one executable, a violet TUI, optional reports and a focus on privacy.
 
-the project is still being worked on locally. the previous Windows build passed 84 automated tests and its dependency audit (December 28, 2026); the next build is being tested.
+now public: **[github.com/eldex0/Kitten-Multitools](https://github.com/eldex0/Kitten-Multitools)**
+
+- 144 automated tests (113 unit + 31 CLI) and a clean `cargo audit`
+- CLI + real-time TUI, report schema 3, TXT/JSON/Markdown/HTML exports
+- 28 public username-search sites, 8 bundled python plugins
+- consent-gated email breach fallback and masked output with `--redact`
+- local tools: Base64, SHA-256, strings, EXIF, DNS, mail security, Discord, and more
+
+<div align="center">
+  <a href="https://github.com/eldex0/Kitten-Multitools">
+    <img src="https://raw.githubusercontent.com/eldex0/Kitten-Multitools/main/assets/screenshots/3-dashboard.svg" alt="Kitten Multitools dashboard" width="760" />
+  </a>
+</div>
 
 ## a few of my projects
 
 | project | what it is |
 | :-- | :-- |
+| [Kitten Multitools](https://github.com/eldex0/Kitten-Multitools) | rust CLI + TUI for authorized security checks, exposure audits and local utilities |
 | [Kitten Vault](https://github.com/eldex0/Kitten-Vault) | local encrypted password manager for Windows |
 | [Open Kitten](https://github.com/eldex0/Open-Kitten) | a privacy-focused browser built with Rust and WebView2 |
 | [Kitten Harness](https://github.com/eldex0/Kitten-Harness) | a Rust desktop AI assistant |
